@@ -6,7 +6,9 @@ All skills are published on Agensi (one-click install for Claude Code and other 
 
 **👉 Creator profile: https://www.agensi.io/creators/masboyalexandria**
 
-Paid skills are one-time purchases. Free skills are free with an Agensi account — and their full source is open on GitHub (links below).
+Paid skills are one-time purchases. Free skills are free with an Agensi account — and their full source is open on GitHub (links below). Paid skills have GitHub showcases with real sample output so you can judge before buying.
+
+**Live deals right now:** Token Launch Radar **$8.50** (was $10) · Landing Page Forge **$12.74** (was $14.99) · SEO Fixer **$12.74** (was $14.99). For Stablecoin Yield Scout and Code Coach, check the listing for the current price.
 
 ## Start free (open source on GitHub)
 
@@ -15,7 +17,7 @@ Paid skills are one-time purchases. Free skills are free with an Agensi account 
 | **Review Lite** | 60-second pre-review scan: secrets, empty catches, debug leftovers, missing tests — traffic-light report with `file:line` findings | [github.com/masboyalexandria/review-lite](https://github.com/masboyalexandria/review-lite) |
 | **Commit Craft Lite** | Conventional-commit messages from your diff: 3 ranked candidates, breaking-change detection, split suggestions | [github.com/masboyalexandria/commit-craft-lite](https://github.com/masboyalexandria/commit-craft-lite) |
 | **README Lite** | Repo README drafted from real facts: correct install command, real modules, honest placeholders, 10-element score | [github.com/masboyalexandria/readme-lite](https://github.com/masboyalexandria/readme-lite) |
-| **Yield Snapshot** | Today's top 10 conservative stablecoin pools in one page, from a 15,900-pool scan | [Agensi — free](https://www.agensi.io/skills/yield-snapshot-top-10-conservative-stablecoin-pools) |
+| **Yield Snapshot** | Today's top 10 conservative stablecoin pools in one page, from a 15,900-pool scan | [Agensi — free](https://www.agensi.io/skills/yield-snapshot-top-10-conservative-stablecoin-pools) · [GitHub source](https://github.com/masboyalexandria/yield-snapshot) |
 
 ## Ship code
 
@@ -31,8 +33,8 @@ Paid skills are one-time purchases. Free skills are free with an Agensi account 
 
 | Skill | Price | What it does |
 |---|---|---|
-| [**Landing Page Forge**](https://www.agensi.io/skills/landing-page-forge-copy-design-in-one-file) | $14.99 | Copy + design for a landing page in one self-contained HTML file |
-| [**SEO Fixer**](https://www.agensi.io/skills/seo-fixer-audit-ready-to-paste-fixes) | $14.99 | SEO audit scored /100 with ready-to-paste fixes |
+| [**Landing Page Forge**](https://www.agensi.io/skills/landing-page-forge-copy-design-in-one-file) | **$12.74 deal** (was $14.99, until ~8 Dec) | Copy + design for a landing page in one self-contained HTML file — [GitHub showcase with example page](https://github.com/masboyalexandria/landing-page-forge) |
+| [**SEO Fixer**](https://www.agensi.io/skills/seo-fixer-audit-ready-to-paste-fixes) | **$12.74 deal** (was $14.99) | SEO audit scored /100 with ready-to-paste fixes — [GitHub showcase with sample report](https://github.com/masboyalexandria/seo-fixer) |
 | **Competitor UX Teardown** | $14.99 | Steal patterns, skip mistakes: evidence-based teardown of competitor pages *(in review)* |
 | **GEO Fixer** | $14.99 | Get cited by AI search: 15-check audit + fixes pack (llms.txt, schema, FAQ) *(in review)* |
 | [**Landing Page + SEO Bundle**](https://www.agensi.io/bundles/landing-page-seo-bundle) | $24.99 | Forge + SEO Fixer together (save 17% vs $29.98 separate) |
@@ -47,8 +49,8 @@ Paid skills are one-time purchases. Free skills are free with an Agensi account 
 
 | Skill | Price | What it does |
 |---|---|---|
-| [**Yield Snapshot**](https://www.agensi.io/skills/yield-snapshot-top-10-conservative-stablecoin-pools) | Free | Top 10 conservative stablecoin pools today |
-| [**Stablecoin Yield Scout**](https://www.agensi.io/skills/stablecoin-yield-scout-live-apy-ranker-with-risk-tiers) | $10 | 730 stablecoin pools ranked into risk tiers with flags and 30-day means |
+| [**Yield Snapshot**](https://www.agensi.io/skills/yield-snapshot-top-10-conservative-stablecoin-pools) | Free | Top 10 conservative stablecoin pools today — [GitHub source](https://github.com/masboyalexandria/yield-snapshot) |
+| [**Stablecoin Yield Scout**](https://www.agensi.io/skills/stablecoin-yield-scout-live-apy-ranker-with-risk-tiers) | Check listing for current price | 730 stablecoin pools ranked into risk tiers with flags and 30-day means — [GitHub showcase with sample output](https://github.com/masboyalexandria/stablecoin-yield-scout) |
 | [**Token Launch Radar**](https://www.agensi.io/skills/token-launch-radar-pre-token-defi-ranker) | $8.50 deal (then $10) | Pre-token DeFi protocols ranked by implied launch value |
 | [**DeFi Radar + Yield Scout Bundle**](https://www.agensi.io/bundles/defi-radar-yield-scout-bundle) | $15 | Radar + Scout together (save 25% vs $20 separate) |
 | **Trade Journal & Risk Auditor** | $14.99 | CSV trades → P&L, drawdown, R-multiples, behavior flags with trade-level evidence *(in review)* |
@@ -57,7 +59,7 @@ Paid skills are one-time purchases. Free skills are free with an Agensi account 
 
 | Skill | Price | What it does |
 |---|---|---|
-| [**Code Coach**](https://www.agensi.io/skills/code-coach-learn-by-building-not-copying) | $19.99 | Learn by building, not copying: 55 missions across 4 tracks, hint ladder, spaced repetition |
+| [**Code Coach**](https://www.agensi.io/skills/code-coach-learn-by-building-not-copying) | Check listing for current price | Learn by building, not copying: 55 missions across 4 tracks, hint ladder, spaced repetition |
 
 ## Coming soon / in review
 

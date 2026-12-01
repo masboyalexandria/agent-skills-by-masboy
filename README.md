@@ -18,6 +18,7 @@ Paid skills are one-time purchases. Free skills are free with an Agensi account 
 | **Commit Craft Lite** | Conventional-commit messages from your diff: 3 ranked candidates, breaking-change detection, split suggestions | [github.com/masboyalexandria/commit-craft-lite](https://github.com/masboyalexandria/commit-craft-lite) |
 | **README Lite** | Repo README drafted from real facts: correct install command, real modules, honest placeholders, 10-element score | [github.com/masboyalexandria/readme-lite](https://github.com/masboyalexandria/readme-lite) |
 | **Yield Snapshot** | Today's top 10 conservative stablecoin pools in one page, from a 15,900-pool scan | [Agensi — free](https://www.agensi.io/skills/yield-snapshot-top-10-conservative-stablecoin-pools) · [GitHub source](https://github.com/masboyalexandria/yield-snapshot) |
+| **Project Doctor** | Why won't your app start? Runtime vs pins, deps, `.env` key parity (names only), ports, stale builds — every blocker with its exact fix command | [github.com/masboyalexandria/project-doctor](https://github.com/masboyalexandria/project-doctor) |
 
 ## Ship code
 
@@ -28,6 +29,7 @@ Paid skills are one-time purchases. Free skills are free with an Agensi account 
 | **Commit Craft Lite** (free) | Free | Ranked conventional-commit candidates from your diff — [source](https://github.com/masboyalexandria/commit-craft-lite) |
 | **Release Pack Pro** | $12.99 | Whole release from git history: commit splits, PR description, changelog, semver *(in review — see below)* |
 | **README Lite** (free) | Free | README from real repo facts, gaps marked honestly — [source](https://github.com/masboyalexandria/readme-lite) |
+| **Project Doctor** (free) | Free | Testing & Debugging: why won't it start — runtime, deps, `.env` parity, ports, stale builds; BLOCKED/DEGRADED/HEALTHY verdicts with fix commands — [source](https://github.com/masboyalexandria/project-doctor) *(in review — see below)* |
 
 ## Launch & rank
 
@@ -74,6 +76,12 @@ These listings are submitted and in Agensi review — direct links will be added
 - **Voiceprint** — $9.99
 - **Trade Journal & Risk Auditor** — $14.99
 - **Release Pack Pro** — $12.99
+- **Project Doctor** — Free ([GitHub source](https://github.com/masboyalexandria/project-doctor))
+
+Landing on Agensi this week:
+
+- **PR Description Writer** — Free. PR descriptions from your real git range: counted files, honest risk flags, no invented test plans
+- **Test Generator Pro** — $9.99. Branch-aware test scaffolding that actually runs — with mutation proof the tests catch real bugs
 
 ## How these skills are built
 

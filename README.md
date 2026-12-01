@@ -1,0 +1,82 @@
+# Agent Skills by Mas Boy
+
+**Free pre-flight tools for your AI agent — plus paid depth versions for when the work matters. Every skill ships with a deterministic checker script and a worked example run on real data. No vibes, evidence.**
+
+All skills are published on Agensi (one-click install for Claude Code and other AI agents):
+
+**👉 Creator profile: https://www.agensi.io/creators/masboyalexandria**
+
+Paid skills are one-time purchases. Free skills are free with an Agensi account — and their full source is open on GitHub (links below).
+
+## Start free (open source on GitHub)
+
+| Skill | What it does | Source |
+|---|---|---|
+| **Review Lite** | 60-second pre-review scan: secrets, empty catches, debug leftovers, missing tests — traffic-light report with `file:line` findings | [github.com/masboyalexandria/review-lite](https://github.com/masboyalexandria/review-lite) |
+| **Commit Craft Lite** | Conventional-commit messages from your diff: 3 ranked candidates, breaking-change detection, split suggestions | [github.com/masboyalexandria/commit-craft-lite](https://github.com/masboyalexandria/commit-craft-lite) |
+| **README Lite** | Repo README drafted from real facts: correct install command, real modules, honest placeholders, 10-element score | [github.com/masboyalexandria/readme-lite](https://github.com/masboyalexandria/readme-lite) |
+| **Yield Snapshot** | Today's top 10 conservative stablecoin pools in one page, from a 15,900-pool scan | [Agensi — free](https://www.agensi.io/skills/yield-snapshot-top-10-conservative-stablecoin-pools) |
+
+## Ship code
+
+| Skill | Price | What it does |
+|---|---|---|
+| **Review Lite** (free) | Free | 60-second traffic-light scan before the real review — [source](https://github.com/masboyalexandria/review-lite) |
+| **Code Review Pro** | $14.99 | Evidence-first correctness review: proven findings, injection-path analysis, regression tests *(in review — see below)* |
+| **Commit Craft Lite** (free) | Free | Ranked conventional-commit candidates from your diff — [source](https://github.com/masboyalexandria/commit-craft-lite) |
+| **Release Pack Pro** | $12.99 | Whole release from git history: commit splits, PR description, changelog, semver *(in review — see below)* |
+| **README Lite** (free) | Free | README from real repo facts, gaps marked honestly — [source](https://github.com/masboyalexandria/readme-lite) |
+
+## Launch & rank
+
+| Skill | Price | What it does |
+|---|---|---|
+| [**Landing Page Forge**](https://www.agensi.io/skills/landing-page-forge-copy-design-in-one-file) | $14.99 | Copy + design for a landing page in one self-contained HTML file |
+| [**SEO Fixer**](https://www.agensi.io/skills/seo-fixer-audit-ready-to-paste-fixes) | $14.99 | SEO audit scored /100 with ready-to-paste fixes |
+| **Competitor UX Teardown** | $14.99 | Steal patterns, skip mistakes: evidence-based teardown of competitor pages *(in review)* |
+| **GEO Fixer** | $14.99 | Get cited by AI search: 15-check audit + fixes pack (llms.txt, schema, FAQ) *(in review)* |
+| [**Landing Page + SEO Bundle**](https://www.agensi.io/bundles/landing-page-seo-bundle) | $24.99 | Forge + SEO Fixer together (save 17% vs $29.98 separate) |
+
+## Write
+
+| Skill | Price | What it does |
+|---|---|---|
+| **Voiceprint** | $9.99 | Write like you, not like a model: measured voice profile, AI-smell score, rewrite to your numbers *(in review)* |
+
+## Trade & yield
+
+| Skill | Price | What it does |
+|---|---|---|
+| [**Yield Snapshot**](https://www.agensi.io/skills/yield-snapshot-top-10-conservative-stablecoin-pools) | Free | Top 10 conservative stablecoin pools today |
+| [**Stablecoin Yield Scout**](https://www.agensi.io/skills/stablecoin-yield-scout-live-apy-ranker-with-risk-tiers) | $10 | 730 stablecoin pools ranked into risk tiers with flags and 30-day means |
+| [**Token Launch Radar**](https://www.agensi.io/skills/token-launch-radar-pre-token-defi-ranker) | $8.50 deal (then $10) | Pre-token DeFi protocols ranked by implied launch value |
+| [**DeFi Radar + Yield Scout Bundle**](https://www.agensi.io/bundles/defi-radar-yield-scout-bundle) | $15 | Radar + Scout together (save 25% vs $20 separate) |
+| **Trade Journal & Risk Auditor** | $14.99 | CSV trades → P&L, drawdown, R-multiples, behavior flags with trade-level evidence *(in review)* |
+
+## Learn
+
+| Skill | Price | What it does |
+|---|---|---|
+| [**Code Coach**](https://www.agensi.io/skills/code-coach-learn-by-building-not-copying) | $19.99 | Learn by building, not copying: 55 missions across 4 tracks, hint ladder, spaced repetition |
+
+## Coming soon / in review
+
+These listings are submitted and in Agensi review — direct links will be added here as each goes live. Meanwhile, find them on the [creator profile](https://www.agensi.io/creators/masboyalexandria):
+
+- **Competitor UX Teardown** — $14.99
+- **GEO Fixer** — $14.99
+- **Review Lite** — Free ([GitHub source](https://github.com/masboyalexandria/review-lite))
+- **Commit Craft Lite** — Free ([GitHub source](https://github.com/masboyalexandria/commit-craft-lite))
+- **Code Review Pro** — $14.99
+- **README Lite** — Free ([GitHub source](https://github.com/masboyalexandria/readme-lite))
+- **Voiceprint** — $9.99
+- **Trade Journal & Risk Auditor** — $14.99
+- **Release Pack Pro** — $12.99
+
+## How these skills are built
+
+Every skill follows the same recipe: a deterministic zero-dependency script does the measuring, the agent does the judging, and the listing shows a worked example with real numbers — including the honest limits. Free skills are the pre-flight check; paid skills are the deep pass. If a number appears in a listing, it came from a real run you can reproduce.
+
+## License
+
+MIT — see [LICENSE](LICENSE). The free skills' source repos are MIT-licensed; paid skills are licensed through Agensi.

@@ -51,15 +51,15 @@ Paid skills are one-time purchases. Free skills are free with an Agensi account 
 |---|---|---|
 | [**Landing Page Builder**](https://www.agensi.io/r/MASBOY?to=/skills/landing-page-builder-copy-design-in-one-file) | **$12.74 deal** (was $14.99, until ~8 Dec) | Copy + design for a landing page in one self-contained HTML file — [GitHub showcase with example page](https://github.com/masboyalexandria/landing-page-forge) |
 | [**SEO Fixer**](https://www.agensi.io/r/MASBOY?to=/skills/seo-fixer-audit-ready-to-paste-fixes) | **$12.74 deal** (was $14.99) | SEO audit scored /100 with ready-to-paste fixes — [GitHub showcase with sample report](https://github.com/masboyalexandria/seo-fixer) |
-| [**Competitor UX Teardown**](https://www.agensi.io/r/MASBOY?to=/skills/competitor-ux-teardown-why-their-funnel-beats-yours) | $14.99 | Steal patterns, skip mistakes: evidence-based teardown of competitor pages |
-| [**GEO Fixer**](https://www.agensi.io/r/MASBOY?to=/skills/geo-fixer-get-cited-by-chatgpt-claude-and-ai-search) | **$12.74 deal** (was $14.99, until ~8 Dec) | Get cited by AI search: 15-check audit + fixes pack (llms.txt, schema, FAQ) |
+| [**Competitor UX Teardown**](https://www.agensi.io/r/MASBOY?to=/skills/competitor-ux-teardown-steal-what-works-skip-what-doesn-t) | $14.99 | Steal patterns, skip mistakes: evidence-based teardown of competitor pages |
+| [**GEO Fixer**](https://www.agensi.io/r/MASBOY?to=/skills/geo-fixer-get-cited-by-chatgpt-perplexity-and-ai-search) | **$12.74 deal** (was $14.99, until ~8 Dec) | Get cited by AI search: 15-check audit + fixes pack (llms.txt, schema, FAQ) |
 | [**Landing Page + SEO Bundle**](https://www.agensi.io/r/MASBOY?to=/bundles/landing-page-seo-bundle) | $24.99 | Landing Page Builder + SEO Fixer together (save 17% vs $29.98 separate) |
 
 ## Write
 
 | Skill | Price | What it does |
 |---|---|---|
-| [**Voiceprint**](https://www.agensi.io/r/MASBOY?to=/skills/voiceprint-does-this-sound-like-you) | $9.99 | Write like you, not like a model: measured voice profile, AI-smell score, rewrite to your numbers |
+| [**Voiceprint**](https://www.agensi.io/r/MASBOY?to=/skills/voiceprint-write-like-you-not-like-an-ai) | $9.99 | Write like you, not like a model: measured voice profile, AI-smell score, rewrite to your numbers |
 
 ## Trade & yield
 

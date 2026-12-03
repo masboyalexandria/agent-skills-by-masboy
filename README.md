@@ -11,16 +11,17 @@ Links to Agensi on this page are affiliate links — if you join through them, I
 
 Paid skills are one-time purchases. Free skills are free with an Agensi account — and their full source is open on GitHub (links below). Paid skills have GitHub showcases with real sample output so you can judge before buying.
 
-**Live deals right now:** Airdrop Radar **$8.50** (was $10, until ~6 Dec) · Landing Page Builder **$12.74** (was $14.99, until ~8 Dec) · SEO Fixer **$12.74** (was $14.99, until ~8 Dec) · GEO Fixer **$12.74** (was $14.99, until ~8 Dec) · Code Coach **$16.99** (was $19.99, until ~8 Dec). Stablecoin Yield Scout is $9.99 (no deal running).
+**Live deals right now:** Landing Page Builder **$12.74** (was $14.99, until ~8 Dec) · SEO Fixer **$12.74** (was $14.99, until ~8 Dec) · GEO Fixer **$12.74** (was $14.99, until ~8 Dec) · Code Coach **$16.99** (was $19.99, until ~8 Dec). Stablecoin Yield Scout is $9.99 (no deal running).
 
-## Start free (open source on GitHub)
+## For developers — start free (open source on GitHub)
+
+Everything above the crypto section is built for one reader: a developer shipping code with an AI agent. The crypto research skills live in their own section at the bottom — a separate line, for a separate reader.
 
 | Skill | What it does | Source |
 |---|---|---|
 | **Code Review Lite** | 60-second pre-review scan: secrets, empty catches, debug leftovers, missing tests — traffic-light report with `file:line` findings | [Agensi — free](https://www.agensi.io/r/MASBOY?to=/skills/code-review-lite-catch-secrets-before-you-commit) · [GitHub source](https://github.com/masboyalexandria/review-lite) |
 | **Git Commit Writer** | Conventional-commit messages from your diff: 3 ranked candidates, breaking-change detection, split suggestions | [Agensi — free](https://www.agensi.io/r/MASBOY?to=/skills/git-commit-writer-conventional-commits-from-your-diff) · [GitHub source](https://github.com/masboyalexandria/commit-craft-lite) |
 | **README Generator** | Repo README drafted from real facts: correct install command, real modules, honest placeholders, 10-element score | [Agensi — free](https://www.agensi.io/r/MASBOY?to=/skills/readme-generator-a-readme-people-actually-read) · [GitHub source](https://github.com/masboyalexandria/readme-lite) |
-| **Yield Snapshot** | Today's top 10 conservative stablecoin pools in one page, from a 15,900-pool scan | [Agensi — free](https://www.agensi.io/r/MASBOY?to=/skills/yield-snapshot-top-10-conservative-stablecoin-pools) · [GitHub source](https://github.com/masboyalexandria/yield-snapshot) |
 | **Project Doctor** | Why won't your app start? Runtime vs pins, deps, `.env` key parity (names only), ports, stale builds — every blocker with its exact fix command | [Agensi — free](https://www.agensi.io/r/MASBOY?to=/skills/project-doctor-why-wont-your-app-start) · [GitHub source](https://github.com/masboyalexandria/project-doctor) |
 | **PR Description Writer** | PR descriptions from your real diff: What/Why/Changes/Testing/Risks, every number counted from git, honest no-tests flag | [github.com/masboyalexandria/pr-writer](https://github.com/masboyalexandria/pr-writer) |
 | **Stack Trace Doctor** | Paste a crash trace, get the root cause, the exact fix, and how to verify it | [github.com/masboyalexandria/stack-trace-doctor](https://github.com/masboyalexandria/stack-trace-doctor) |
@@ -61,13 +62,15 @@ Paid skills are one-time purchases. Free skills are free with an Agensi account 
 |---|---|---|
 | [**Voiceprint**](https://www.agensi.io/r/MASBOY?to=/skills/voiceprint-write-like-you-not-like-an-ai) | $9.99 | Write like you, not like a model: measured voice profile, AI-smell score, rewrite to your numbers |
 
-## Trade & yield
+## Trade & yield — the crypto line (separate reader)
+
+Pre-token research and stablecoin yield tools, kept apart from the developer tools above on purpose: different buyer, different shelf.
 
 | Skill | Price | What it does |
 |---|---|---|
 | [**Yield Snapshot**](https://www.agensi.io/r/MASBOY?to=/skills/yield-snapshot-top-10-conservative-stablecoin-pools) | Free | Top 10 conservative stablecoin pools today — [GitHub source](https://github.com/masboyalexandria/yield-snapshot) |
 | [**Stablecoin Yield Scout**](https://www.agensi.io/r/MASBOY?to=/skills/stablecoin-yield-scout-apy-ranker-with-risk-flags) | $9.99 | 730 stablecoin pools ranked into risk tiers with flags and 30-day means — [GitHub showcase with sample output](https://github.com/masboyalexandria/stablecoin-yield-scout) |
-| [**Airdrop Radar**](https://www.agensi.io/r/MASBOY?to=/skills/airdrop-radar-pre-token-defi-ranked-by-implied-value) | $8.50 deal (then $10) | Pre-token DeFi protocols ranked by implied launch value |
+| [**Airdrop Radar**](https://www.agensi.io/r/MASBOY?to=/skills/airdrop-radar-pre-token-defi-ranked-by-implied-value) | $9.99 | Pre-token DeFi protocols ranked by implied launch value |
 | [**DeFi Radar + Yield Scout Bundle**](https://www.agensi.io/r/MASBOY?to=/bundles/defi-radar-yield-scout-bundle) | $15 | Radar + Scout together (save 25% vs $19.99 separate) |
 | [**Trade Journal Auditor**](https://www.agensi.io/r/MASBOY?to=/skills/trade-journal-auditor-find-the-habits-costing-you-money) | $14.99 | CSV trades → P&L, drawdown, R-multiples, behavior flags with trade-level evidence |
 

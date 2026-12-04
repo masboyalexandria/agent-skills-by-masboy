@@ -13,6 +13,15 @@ Paid skills are one-time purchases. Free skills are free with an Agensi account 
 
 **Live deals right now:** Landing Page Builder **$12.74** (was $14.99, until ~8 Dec) · SEO Fixer **$12.74** (was $14.99, until ~8 Dec) · GEO Fixer **$12.74** (was $14.99, until ~8 Dec) · Code Coach **$16.99** (was $19.99, until ~8 Dec). Stablecoin Yield Scout is $9.99 (no deal running).
 
+## Proof from real repos (this week)
+
+Not testimonials — each line links to the repo or PR where it happened.
+
+- **foundry-x402** ([sapphire-japan/machine-utility-foundry](https://github.com/sapphire-japan/machine-utility-foundry)) — a Code Review Lite pass on the v0.4.4 diff found the double-settle guard resting on the first-answering RPC with a 24-hour clock-drift tolerance. The maintainer's v0.4.5 release cut the drift cap to 120 seconds, added stale-RPC failover and automatic reconciliation — and the regression test is literally named `[HIGH-1 / Mas Boy]` (`test/safeFetch.test.ts:2411`).
+- **aifuzzer** ([Shura5860/aifuzzer](https://github.com/Shura5860/aifuzzer)) — the review flagged a plugin loader that silently skipped malformed probe plugins. The fix logs the skipped file by name, with a regression test proving the valid plugin still loads; `main.rs` also went from 1,295 to 136 lines in the same cleanup.
+- **RagLeap** ([ragleap/ragleap-core PR #1666](https://github.com/ragleap/ragleap-core/pull/1666)) — a free scan flagged silent error-swallowing in three audit-write paths. The fix merged: warnings instead of bare `pass`, 5 new regression tests, 58 tests passing.
+- **verilays** ([yinoni/verilays](https://github.com/yinoni/verilays)) — three of my PRs merged upstream: [#97](https://github.com/yinoni/verilays/pull/97) planted-case fixtures, [#105](https://github.com/yinoni/verilays/pull/105) checker version in every verdict, [#107](https://github.com/yinoni/verilays/pull/107) `verified_late` reporting.
+
 ## For developers — start free (open source on GitHub)
 
 Everything above the crypto section is built for one reader: a developer shipping code with an AI agent. The crypto research skills live in their own section at the bottom — a separate line, for a separate reader.

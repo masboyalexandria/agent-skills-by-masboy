@@ -22,6 +22,8 @@ Not testimonials — each line links to the repo or PR where it happened.
 - **RagLeap** ([ragleap/ragleap-core PR #1666](https://github.com/ragleap/ragleap-core/pull/1666)) — a free scan flagged silent error-swallowing in three audit-write paths. The fix merged: warnings instead of bare `pass`, 5 new regression tests, 58 tests passing.
 - **verilays** ([yinoni/verilays](https://github.com/yinoni/verilays)) — three of my PRs merged upstream: [#97](https://github.com/yinoni/verilays/pull/97) planted-case fixtures, [#105](https://github.com/yinoni/verilays/pull/105) checker version in every verdict, [#107](https://github.com/yinoni/verilays/pull/107) `verified_late` reporting.
 
+Full write-up with every finding and fix linked: [Three maintainers shipped fixes from my free code reviews this week](https://masboyalexandria.hashnode.dev/three-maintainers-shipped-fixes-from-my-free-code-reviews-this-week).
+
 ## For developers — start free (open source on GitHub)
 
 Everything above the crypto section is built for one reader: a developer shipping code with an AI agent. The crypto research skills live in their own section at the bottom — a separate line, for a separate reader.

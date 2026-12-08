@@ -35,7 +35,7 @@ Everything above the crypto section is built for one reader: a developer shippin
 | **README Generator: A README People Actually Read** | Your repo is good and nobody can tell: reads your project and writes the README it deserves — what it does, how to run it, real usage examples — scored against a 10-point completeness check | [Agensi — free](https://www.agensi.io/r/MASBOY?to=/skills/readme-generator-a-readme-people-actually-read) · [GitHub source](https://github.com/masboyalexandria/readme-lite) |
 | **Project Doctor: Debug Why Your App Won't Start** | Your project won't start and the error tells you nothing: debugs it deterministically — runtime versions, missing dependencies, `.env` gaps, port conflicts, stale builds — verdict BLOCKED, DEGRADED or HEALTHY, every blocker with its exact fix command. Secret values never printed | [Agensi — free](https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria) · [GitHub source](https://github.com/masboyalexandria/project-doctor) |
 | **PR Description Writer: From Diff to Review-Ready** | "Fixes stuff" is not a pull-request description: reads your real branch diff and drafts What, Why, Changes, Testing and Risks — every number counted from git, honest flag when no tests changed, no invented test plans | [Agensi — free](https://www.agensi.io/r/MASBOY?to=/skills/pr-description-writer-from-diff-to-review-ready) · [GitHub source](https://github.com/masboyalexandria/pr-writer) |
-| **Stack Trace Doctor** | Paste a crash trace, get the root cause, the exact fix, and how to verify it | [github.com/masboyalexandria/stack-trace-doctor](https://github.com/masboyalexandria/stack-trace-doctor) |
+| **Stack Trace Doctor: Find the Real Line That Broke** | A wall of stack trace and no idea which line is yours? Parses JS/TS and Python traces deterministically: names the error, finds your innermost frame, separates your code from library noise, ranks likely causes with a concrete next check and fix each — 23 patterns, zero dependencies. Proof: 3 real traces (Node TypeError, Python KeyError, MODULE_NOT_FOUND) diagnosed and fix-verified by re-running to exit 0 | [Agensi — free (listing landing)](https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria) · [GitHub source](https://github.com/masboyalexandria/stack-trace-doctor) |
 | **Dependency Auditor** | Lockfile drift, duplicate versions, phantom and unused deps — graded report | [github.com/masboyalexandria/dependency-auditor](https://github.com/masboyalexandria/dependency-auditor) |
 | **Env Contract** | Catches `.env` drift: variables your code reads but never declares, declared but never used | [github.com/masboyalexandria/env-contract](https://github.com/masboyalexandria/env-contract) |
 | **Seed Data Generator** | Deterministic seed data from your real schemas — same seed, byte-identical output | [github.com/masboyalexandria/seed-data-generator](https://github.com/masboyalexandria/seed-data-generator) |
@@ -58,6 +58,7 @@ Everything above the crypto section is built for one reader: a developer shippin
 | [**Release Pack: Changelog, Version Bump and Notes in One Go**](https://www.agensi.io/r/MASBOY?to=/skills/release-pack-changelog-version-bump-and-notes-in-one-go) | $12.99 | Shipping day shouldn't mean an hour of changelog archaeology: grouped commits, paste-ready PR description, Keep-a-Changelog entry, evidence-backed semver bump and release notes. Real run: on the setpay repo's git history (6 commits) it grouped commits by type and called a MINOR bump with evidence — no breaking signals fired |
 | [**README Generator: A README People Actually Read**](https://www.agensi.io/r/MASBOY?to=/skills/readme-generator-a-readme-people-actually-read) | Free | README from real repo facts, scored against a 10-point completeness check — [source](https://github.com/masboyalexandria/readme-lite) |
 | [**Project Doctor: Debug Why Your App Won't Start**](https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria) | Free | Testing & Debugging: runtime versions, missing dependencies, `.env` gaps, port conflicts, stale builds — BLOCKED/DEGRADED/HEALTHY verdicts, every blocker with its exact fix command — [source](https://github.com/masboyalexandria/project-doctor) |
+| [**Stack Trace Doctor: Find the Real Line That Broke**](https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria) | Free | Testing & Debugging: your app crashed and the trace is mostly runtime noise — deterministic JS/TS + Python parsing names the error, points at your innermost frame (`summarize-board.mjs:19:27`, not the 3 Node-internal frames under it), and ranks causes with a next check and fix each. Proof: 3 real traces on a 177-row dataset, every ranked #1 fix applied and re-run to exit 0 — [source](https://github.com/masboyalexandria/stack-trace-doctor) |
 
 ## Launch & rank
 
@@ -115,7 +116,11 @@ These paid skills are landing on Agensi in staggered releases through January; t
 
 ## Coming soon
 
-All 18 skills above are live on Agensi now. The next wave lands in staggered releases — one new listing every two days through January, so each gets its own launch window. Meanwhile, find everything current on the [creator profile](https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria).
+The skills above with direct Agensi listing links are live now. The next wave lands in staggered releases — one new listing every two days through January, so each gets its own launch window. Meanwhile, find everything current on the [creator profile](https://www.agensi.io/r/MASBOY?to=/creators/masboyalexandria).
+
+**Landing next (Agensi submission queued):**
+
+- **Stack Trace Doctor: Find the Real Line That Broke** (Free) — full source already open at [github.com/masboyalexandria/stack-trace-doctor](https://github.com/masboyalexandria/stack-trace-doctor); its direct Agensi listing link replaces the profile links above the moment the listing goes live.
 
 ## How these skills are built
 

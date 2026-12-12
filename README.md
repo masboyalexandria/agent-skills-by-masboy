@@ -1,5 +1,7 @@
 # Agent Skills by Mas Boy
 
+**Try one free right now (no install):** `npx github:masboyalexandria/code-review-lite ./your-repo` · **Live demo page:** [Yield Snapshot landing](https://masboyalexandria.github.io/agensi-demos/yield-snapshot-landing.html)
+
 **Free pre-flight tools for your AI agent — plus paid depth versions for when the work matters. Every skill ships with a deterministic checker script and a worked example run on real data. No vibes, evidence.**
 
 All skills are published on Agensi (one-click install for Claude Code and other AI agents):

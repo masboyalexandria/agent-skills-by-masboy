@@ -102,7 +102,7 @@ These paid skills are landing on Agensi in staggered releases through January; t
 | Skill | What it proves | Showcase |
 |---|---|---|
 | **Test Generator Pro** | Generated tests with mutation proof: 22/22 pass, 6/6 planted mutants killed — now live on Agensi ($9.99) | [Agensi](https://www.agensi.io/r/MASBOY?to=/skills/test-generator-pro-tests-that-catch-bugs-proven) · [github.com/masboyalexandria/test-generator-pro](https://github.com/masboyalexandria/test-generator-pro) |
-| **API Doc Generator** | API docs generated from real endpoints, completeness scored (88/100 on a real app) | [github.com/masboyalexandria/api-doc-generator](https://github.com/masboyalexandria/api-doc-generator) |
+| **API Doc Generator** | API docs generated from real Next.js/Express routes with file:line proof — 5 endpoints, completeness 92/100 on PredArena, full sample output in repo ($9.99) | [github.com/masboyalexandria/api-doc-generator](https://github.com/masboyalexandria/api-doc-generator) · [sample output](https://github.com/masboyalexandria/api-doc-generator/blob/main/sample-output/API.md) |
 | **SQL Explainer** | Query plans explained with cost scores — 100/51/79 on real radar queries | [github.com/masboyalexandria/sql-explainer](https://github.com/masboyalexandria/sql-explainer) |
 | **Accessibility Auditor** | WCAG checks scored /100 — 98 on a clean page, 28 on a planted-broken fixture, 17/17 caught | [github.com/masboyalexandria/accessibility-auditor](https://github.com/masboyalexandria/accessibility-auditor) |
 | **Bundle Size Doctor** | Finds what's bloating your bundle — 276.77 MB / 313 packages dissected on a real app | [github.com/masboyalexandria/bundle-size-doctor](https://github.com/masboyalexandria/bundle-size-doctor) |
